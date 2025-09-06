@@ -1,0 +1,137 @@
+/* Additional Layout Styles for Inscribemate */
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Sections */
+section {
+  padding: 4rem 0;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+/* How It Works Section */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.step {
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 auto 1rem;
+}
+
+/* Contact Form */
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.25rem;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Dark Theme Adjustments */
+.dark-theme .step {
+  background-color: #1e1e1e;
+}
+
+.dark-theme .step-number {
+  background-color: var(--primary-color);
+  color: var(--background-color);
+}
+
+.dark-theme .form-group input,
+.dark-theme .form-group textarea {
+  background-color: #1e1e1e;
+  border-color: #333333;
+  color: var(--text-color);
+}
+
+/* Contrast Theme Adjustments */
+.contrast-theme .step {
+  background-color: #ffffff;
+  border: 2px solid #000000;
+}
+
+.contrast-theme .form-group input,
+.contrast-theme .form-group textarea {
+  border: 2px solid #000000;
+}
+
+/* WXGA Compatibility */
+@media (max-width: 1366px) {
+  section {
+    padding: 3rem 0;
+  }
+  
+  section h2 {
+    font-size: 1.75rem;
+  }
+  
+  .steps {
+    gap: 1.5rem;
+  }
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  section {
+    padding: 2rem 0;
+  }
+  
+  section h2 {
+    font-size: 1.5rem;
+  }
+  
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  
+  .jitsi-container {
+    height: 400px;
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="60" viewBox="0 0 200 60">
+  <style>
+    .logo-text { font-family: Arial, sans-serif; font-weight: bold; }
+    .dark-theme .logo-text { fill: white; }
+    .contrast-theme .logo-text { fill: black; }
+  </style>
+  <g>
+    <!-- Icon part - a simple eye with pen symbol -->
+    <ellipse cx="30" cy="30" rx="20" ry="15" stroke="currentColor" stroke-width="2" fill="none" class="logo-icon"/>
+    <circle cx="30" cy="30" r="8" fill="currentColor" class="logo-icon-pupil"/>
+    <line x1="45" y1="15" x2="55" y2="25" stroke="currentColor" stroke-width="2" class="logo-icon-pen"/>
+    <polygon points="55,25 58,28 52,30 50,24" fill="currentColor" class="logo-icon-pen-tip"/>
+    
+    <!-- Text part -->
+    <text x="65" y="35" font-size="18" class="logo-text">InscribeMate</text>
+  </g>
+</svg>
